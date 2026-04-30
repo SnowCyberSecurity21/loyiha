@@ -1,0 +1,49 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.iws
+
+# Kotlin
+.kotlin/
+
+# VS Code
+.vscode/
+
+# JVM heap dumps
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Room schema exports
+# (keep in git for migration validation, but uncomment to ignore)
+# app/schemas/
+
+# Proguard
+proguard-mapping.txt

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Compose handles all theming internally. This XML theme is used ONLY for:
+        - Window background color (prevents white flash before Compose renders)
+        - Disabling the system window open/close animation (fixes double-animation bug)
+        - Status bar / nav bar chrome
+    -->
+    <style name="Theme.ProductivityAssistant" parent="android:Theme.Material.NoActionBar">
+        <!-- Match Lottie splash background so there is zero flicker on launch -->
+        <item name="android:windowBackground">@color/app_background</item>
+        <!-- Disable the system activity open/close animation entirely -->
+        <item name="android:windowAnimationStyle">@null</item>
+        <!-- Edge-to-edge support -->
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
